@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9bf"/><stop offset=".45" stop-color="#e3a75a"/><stop offset="1" stop-color="#8a5222"/></linearGradient>
+<linearGradient id="preto" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2745"/><stop offset=".5" stop-color="#1a1022"/><stop offset="1" stop-color="#0c0711"/></linearGradient>
+<linearGradient id="preto-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34233f"/><stop offset="1" stop-color="#0e0814"/></linearGradient>
+<radialGradient id="sombra"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<linearGradient id="caixa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4b2260"/><stop offset="1" stop-color="#241033"/></linearGradient>
+<linearGradient id="caixa-lid" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5c2c74"/><stop offset="1" stop-color="#3a1a4c"/></linearGradient>
+</defs><ellipse cx="200" cy="338" rx="120" ry="12" fill="url(#sombra)"/>
+<rect x="108" y="196" width="184" height="134" rx="8" fill="url(#caixa)" stroke="#e3a75a" stroke-opacity=".5"/>
+<rect x="98" y="154" width="204" height="52" rx="8" fill="url(#caixa-lid)" stroke="#e3a75a" stroke-opacity=".6"/>
+<rect x="188" y="154" width="24" height="176" fill="url(#ouro)"/>
+<path d="M200 154 C168 92 118 118 164 156Z" fill="url(#ouro)" stroke="#8a5222" stroke-width="1.5"/>
+<path d="M200 154 C232 92 282 118 236 156Z" fill="url(#ouro)" stroke="#8a5222" stroke-width="1.5"/>
+<circle cx="200" cy="156" r="11" fill="#c98a45" stroke="#8a5222" stroke-width="1.5"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><defs>
+<linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe9bf"/><stop offset=".45" stop-color="#e3a75a"/><stop offset="1" stop-color="#8a5222"/></linearGradient>
+<linearGradient id="preto" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a2745"/><stop offset=".5" stop-color="#1a1022"/><stop offset="1" stop-color="#0c0711"/></linearGradient>
+<linearGradient id="preto-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34233f"/><stop offset="1" stop-color="#0e0814"/></linearGradient>
+<radialGradient id="sombra"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+
+</defs><ellipse cx="200" cy="296" rx="112" ry="12" fill="url(#sombra)"/>
+<rect x="96" y="92" width="208" height="86" rx="14" fill="url(#preto-v)" stroke="#e3a75a" stroke-opacity=".5" stroke-width="1.5"/>
+<rect x="110" y="104" width="180" height="62" rx="8" fill="#fff" opacity=".08"/>
+<path d="M120 112 L168 112 L140 160 L120 160Z" fill="#fff" opacity=".07"/>
+<rect x="96" y="148" width="208" height="124" rx="14" fill="url(#preto-v)" stroke="url(#ouro)" stroke-width="2"/>
+<rect x="112" y="166" width="38" height="38" rx="9" fill="#f3d6a8"/><rect x="116" y="170" width="14" height="6" rx="3" fill="#fff" opacity=".35"/><rect x="156" y="166" width="38" height="38" rx="9" fill="#e2ac6c"/><rect x="160" y="170" width="14" height="6" rx="3" fill="#fff" opacity=".35"/><rect x="200" y="166" width="38" height="38" rx="9" fill="#c8803d"/><rect x="204" y="170" width="14" height="6" rx="3" fill="#fff" opacity=".35"/><rect x="244" y="166" width="38" height="38" rx="9" fill="#8b4a25"/><rect x="248" y="170" width="14" height="6" rx="3" fill="#fff" opacity=".35"/><rect x="112" y="212" width="38" height="38" rx="9" fill="#f4c3a3"/><rect x="116" y="216" width="14" height="6" rx="3" fill="#fff" opacity=".28"/><rect x="156" y="212" width="38" height="38" rx="9" fill="#d68a64"/><rect x="160" y="216" width="14" height="6" rx="3" fill="#fff" opacity=".28"/><rect x="200" y="212" width="38" height="38" rx="9" fill="#a4503a"/><rect x="204" y="216" width="14" height="6" rx="3" fill="#fff" opacity=".28"/><rect x="244" y="212" width="38" height="38" rx="9" fill="#3d2429"/><rect x="248" y="216" width="14" height="6" rx="3" fill="#fff" opacity=".28"/>
+</svg>
